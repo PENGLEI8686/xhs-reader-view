@@ -1,0 +1,36 @@
+{
+  "name": "xhs-reader-view",
+  "version": "0.1.0",
+  "description": "小红书笔记AI审稿Skill：模拟目标读者刷笔记，定位划走点并输出解读报告。",
+  "license": "MIT",
+  "author": "PENGLEI8686",
+  "homepage": "https://github.com/PENGLEI8686/xhs-reader-view#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PENGLEI8686/xhs-reader-view.git"
+  },
+  "keywords": [
+    "codex",
+    "skill",
+    "agent-skill",
+    "xhs",
+    "xiaohongshu",
+    "rednote",
+    "content-review"
+  ],
+  "bin": {
+    "xhs-reader-view": "bin/install.js"
+  },
+  "files": [
+    "SKILL.md",
+    "references/",
+    "assets/",
+    "agents/",
+    "bin/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  }
+}
