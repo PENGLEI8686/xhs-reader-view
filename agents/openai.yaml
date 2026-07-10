@@ -1,5 +1,5 @@
 interface:
-  display_name: "读者视角"
-  short_description: "让AI扮演小红书目标读者，定位划走点并输出审稿报告。"
+  display_name: "Reader View / 读者视角"
+  short_description: "让 AI 扮演小红书目标读者，定位划走点并输出审稿报告"
   brand_color: "#FF2442"
-  default_prompt: "帮我看看这篇小红书笔记，读者会怎么想？"
+  default_prompt: "使用 $xhs-reader-view，帮我从读者视角审一篇小红书笔记，定位划走点并给出改写建议。"

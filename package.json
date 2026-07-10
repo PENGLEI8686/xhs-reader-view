@@ -1,7 +1,7 @@
 {
   "name": "xhs-reader-view",
-  "version": "0.1.0",
-  "description": "小红书笔记AI审稿Skill：模拟目标读者刷笔记，定位划走点并输出解读报告。",
+  "version": "0.1.1",
+  "description": "Xiaohongshu note reader-view review Skill that simulates target readers, finds drop-off points, and gives revision advice.",
   "license": "MIT",
   "author": "PENGLEI8686",
   "homepage": "https://github.com/PENGLEI8686/xhs-reader-view#readme",

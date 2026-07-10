@@ -1,46 +1,26 @@
-# xhs-reader-view
+# Reader View / 读者视角小红书笔记审稿
 
-读者视角｜小红书笔记 AI 审稿 Skill。
+[中文](#中文) | [English](#english)
 
-发笔记前，先让 AI 扮演「读者」帮你审稿。这个 Skill 会根据笔记内容自动生成一位虚拟目标读者，模拟 TA 刷到你笔记后的完整心理历程，全程第一人称内心独白，精确标出划走点，并基于「两关六问」模型输出解读报告、改写建议和可视化报告卡。
+## 中文
 
-## 它能帮你做什么
+读者视角是一款小红书笔记 AI 审稿 Skill。发笔记前，先让 AI 扮演目标读者，完整模拟 TA 刷到你笔记后的心理历程，告诉你哪一句会划走、为什么没有点赞或关注，并基于“两关六问”模型输出解读报告、改写建议和可视化报告卡。
 
-### 01 AI 扮演读者审稿
+### 它能帮你做什么
 
-根据标题、正文和首图，自动生成一位虚拟目标读者：有名字、有年龄、有人设标签。它会完整刷一遍你的笔记，告诉你 TA 在每一段到底怎么想、在哪一句划走、为什么没有点赞或关注。
+- **AI 扮演读者审稿**：自动生成目标读者画像，用第一人称内心独白说出真实阅读反应。
+- **两关六问评分体系**：读者视角四问（停不停、读不读、赞不赞、粉不粉）+ 平台视角两问（过不过审、推不推流）。
+- **闭环 SOP**：解读 → 改写 → 再读，让同一位读者验收修改后的版本。
+- **可视化报告卡**：输出读者金句、评分、六问结果和关键建议，方便保存复盘。
 
-### 02 两关六问评分体系
+### 适合谁
 
-每篇小红书笔记都有两个读者：人和机器。
-
-- 第一关 · 读者视角：停不停？读不读？赞不赞？粉不粉？
-- 第二关 · 平台视角：过不过审？推不推流？
-
-两关是因果关系：推不推流看的不是你自认为写得好不好，而是前四问里读者的行为信号。
-
-### 03 闭环 SOP
-
-不是只给一个分数，而是形成完整闭环：
-
-```text
-解读（听读者怎么说）→ 改写（一键出优化版）→ 再读（同一位读者验收）
-```
-
-改完之后不是换个人重新打分，而是让同一位读者再读一遍，你可以直观看到分数和体验变化。
-
-### 04 可视化报告卡
-
-每次解读自动生成可视化报告卡和读者语录卡，包含读者金句、评分、六问结果和关键建议。适合保存复盘，也适合发到创作群里讨论。
-
-## 适合谁
-
-- 发笔记前想知道「读者到底会怎么看」的小红书创作者
-- 笔记数据总是不理想、找不到原因的创作者
+- 发笔记前想知道“读者到底会怎么看”的小红书创作者
+- 笔记数据不理想、找不到原因的创作者
 - 想建立系统性内容自查习惯的认真型博主
-- 不适合：公众号文章、短视频脚本或纯多平台合规审核
+- 不适合公众号文章、短视频脚本或纯多平台合规审核
 
-## 安装
+### 安装
 
 推荐使用 npx 一键安装：
 
@@ -48,60 +28,88 @@
 npx github:PENGLEI8686/xhs-reader-view
 ```
 
-安装完成后，重启 Codex，或在 Codex app 中使用 **Force Reload Skills**。
+安装完成后，重启 Codex，或在 Codex app 中使用 `Force Reload Skills`。
 
-如果已经安装过旧版本，可以覆盖安装：
+覆盖安装：
 
 ```bash
 npx github:PENGLEI8686/xhs-reader-view -- --force
 ```
 
-如果你不想使用 npx，也可以直接 clone 到 Codex skills 目录：
+也可以直接 clone 到 skills 目录：
 
 ```bash
 mkdir -p ~/.agents/skills
 git clone https://github.com/PENGLEI8686/xhs-reader-view.git ~/.agents/skills/xhs-reader-view
 ```
 
-之后更新：
+### 使用示例
+
+```text
+使用 $xhs-reader-view，帮我看看这篇小红书笔记，读者会怎么想？
+```
+
+```text
+发之前帮我检查一下这篇笔记，指出划走点并给改写建议。
+```
+
+### 注意
+
+评分评估的是内容本身的上限，实际流量还受账号权重、发布时间、封面质量等因素影响。合规扫描仅供内容自查参考，不构成法律意见。
+
+## English
+
+Reader View is a Xiaohongshu / RedNote note review Skill. Before publishing, it simulates a target reader reading your note, shows the reader’s inner reactions, identifies exact drop-off points, and provides a structured diagnosis based on a “two gates, six questions” framework.
+
+It can also generate rewrite suggestions and run a second-pass review with the same simulated reader after you revise the note.
+
+### What It Helps With
+
+- **Reader simulation**: create a concrete target reader persona and narrate the reading journey in first person.
+- **Two-gate, six-question review**: reader gate (stop, read, like, follow) plus platform gate (compliance, recommendation potential).
+- **Closed-loop revision**: diagnose, rewrite, then re-read the revised version.
+- **Visual report cards**: summarize key quotes, scores, risks, and recommendations for review or discussion.
+
+### Who It Is For
+
+- Xiaohongshu / RedNote creators who want to understand reader reactions before publishing
+- Creators whose notes underperform but who cannot identify why
+- Bloggers building a systematic content self-review process
+- Not for WeChat articles, short-video scripts, or broad multi-platform compliance review
+
+### Installation
+
+Recommended one-line install:
 
 ```bash
-cd ~/.agents/skills/xhs-reader-view
-git pull
+npx github:PENGLEI8686/xhs-reader-view
 ```
 
-## 使用
+After installation, restart Codex or use `Force Reload Skills` in the Codex app.
 
-Ask your AI assistant:
+To overwrite an existing installation:
+
+```bash
+npx github:PENGLEI8686/xhs-reader-view -- --force
+```
+
+You can also clone the repository directly:
+
+```bash
+mkdir -p ~/.agents/skills
+git clone https://github.com/PENGLEI8686/xhs-reader-view.git ~/.agents/skills/xhs-reader-view
+```
+
+### Example Prompts
 
 ```text
-帮我看看这篇小红书笔记，读者会怎么想？
+Use $xhs-reader-view to review this Xiaohongshu note from a target reader’s perspective.
 ```
-
-然后发来你的笔记标题和正文。有首图的话一起发，能解锁完整六问评分。
-
-You can also explicitly invoke the skill by mentioning:
 
 ```text
-$xhs-reader-view
+Before I publish this RedNote post, identify where readers may drop off and suggest revisions.
 ```
 
-## 小提示
+### Note
 
-- 发来标题 + 正文即可解读；附首图可解锁完整评分
-- 评分评估的是内容本身的上限，实际流量还受账号权重、发布时间等影响
-- 不输出点击率、阅读量等预测数值
-- 合规扫描仅供内容自查参考，不构成法律意见
-
-## Files
-
-- `SKILL.md`: Main Skill instructions
-- `references/journey-framework.md`: 两关六问评分框架
-- `references/examples.md`: 高中低分示例与输出校准
-- `references/compliance-kb.md`: 合规与敏感词知识库
-- `assets/report-template.md`: 可视化报告卡模板
-- `assets/build-script.md`: 报告卡生成脚本说明
-
-## License
-
-MIT
+The score estimates the content’s potential, not guaranteed traffic. Actual performance depends on account authority, timing, cover image, and platform distribution. Compliance checks are for self-review only and are not legal advice.
